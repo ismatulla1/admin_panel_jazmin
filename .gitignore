@@ -1,0 +1,43 @@
+# Python cache va log fayllar
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.log
+
+# Virtual muhit (env, venv, .venv)
+env/
+venv/
+.venv/
+ENV/
+
+# Django migration fayllari (kerak bo‘lsa saqlash mumkin, lekin test loyihada tashlab yuboriladi)
+*/migrations/__pycache__/
+*/migrations/*.py
+
+# IDE fayllari
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS fayllar
+.DS_Store
+Thumbs.db
+
+# Static va media fayllar (deployment paytida qayta yaratiladi)
+staticfiles/
+media/
+
+# Local sozlamalar
+*.env
+.env.local
+.env.prod
+.env.dev
+
+# Pytest, coverage va boshqa test fayllari
+.coverage
+.tox/
+.pytest_cache/
+htmlcov/
